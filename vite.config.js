@@ -2,8 +2,7 @@ import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 
 // Fill this in once the site has an address, like 'https://example.com'. Shared links then show preview.png.
-const SITE_ADDRESS = '';
-
+const SITE_ADDRESS = 'https://which-score-is-fair.michael-carlisle0413.workers.dev';
 const linkPreview = {
   name: 'link-preview',
   transformIndexHtml: () => !SITE_ADDRESS ? [] : [
